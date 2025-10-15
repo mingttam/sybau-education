@@ -6,11 +6,11 @@ Each module resides in its own folder and preserves its full Git commit history.
 ## 📁 Folder Structure
 
 sybau-education/
-│
-├── javaspringboot-course-project/ # Backend API (Spring Boot)
-├── nextjs-course-project/ # Main web app (Next.js)
-├── reactjs-course-project/ # Admin dashboard (React)
-└── pdf_convert/ # PDF conversion service (Nodejs)
+
+- javaspringboot-course-project/ # Backend API (Spring Boot)
+- nextjs-course-project/ # Main web app (Next.js)
+- reactjs-course-project/ # Admin dashboard (React)
+- pdf_convert/ # PDF conversion service (Nodejs)
 
 ## 🔗 Original Repositories
 
